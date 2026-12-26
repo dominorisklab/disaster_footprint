@@ -5,7 +5,8 @@ title: Disaster Footprint Model
 authors:
   - family-names: Wang
     given-names: Daoping
-repository-code: "https://github.com/daopingw/disaster_footprint"
+repository-code: "https://github.com/dominorisklab/disaster_footprint"
+url: "https://disaster-footprint-model.readthedocs.io/en/stable/"
 license: MIT
 keywords:
   - disaster footprint

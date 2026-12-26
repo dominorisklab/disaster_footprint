@@ -20,6 +20,12 @@ classifiers = [
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.23", "pandas>=1.5", "matplotlib>=3.6", "networkx>=3.0"]
 
+[project.urls]
+Documentation = "https://disaster-footprint-model.readthedocs.io/en/stable/"
+Repository = "https://github.com/dominorisklab/disaster_footprint"
+Issues = "https://github.com/dominorisklab/disaster_footprint/issues"
+Changelog = "https://github.com/dominorisklab/disaster_footprint/releases"
+
 [project.scripts]
 dfm = "disaster_footprint.cli:main"
 

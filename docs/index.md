@@ -2,6 +2,8 @@
 
 What happens to a downstream producer after its supplier closes? Which regions continue losing output after a road reopens? This agent-based model lets you follow orders, inventories and repairs through a multi-regional production network.
 
+[Quick start](start.md) · [GitHub](https://github.com/dominorisklab/disaster_footprint) · [PyPI](https://pypi.org/project/disaster-footprint/) · [Report an issue](https://github.com/dominorisklab/disaster_footprint/issues)
+
 ![The baseline economy and disaster scenario enter the same simulation. Results use records from all stages of each step.](figures/overview.svg)
 
 ## What is an agent?

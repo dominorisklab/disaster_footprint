@@ -2,6 +2,8 @@
 
 供应商停产后，下游还能维持多久？一条道路重新开放后，哪些地区还在减产？Disaster Footprint Model 是一个基于主体的多区域经济模型。你可以沿着订单、库存和重建记录，追踪冲击如何在供应链中传播。
 
+[快速入门](start.md) · [GitHub 源码](https://github.com/dominorisklab/disaster_footprint) · [PyPI 安装包](https://pypi.org/project/disaster-footprint/) · [反馈问题](https://github.com/dominorisklab/disaster_footprint/issues)
+
 ![基准经济系统和灾害情景共同进入模拟，结果统计使用每一期各阶段的记录。](../figures/overview-zh.svg)
 
 ## 谁在做决策
