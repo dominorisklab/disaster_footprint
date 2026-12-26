@@ -1,0 +1,18 @@
+{
+  "steps": 30,
+  "config": {
+    "substitution": "fixed",
+    "trace": true
+  },
+  "events": [
+    {
+      "type": "TransportShock",
+      "origin": "c02",
+      "destination": "c03",
+      "sector": "n02",
+      "reduction": 1.0,
+      "start": 2,
+      "duration": 8
+    }
+  ]
+}

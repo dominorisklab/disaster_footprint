@@ -1,0 +1,35 @@
+{
+  "steps": 30,
+  "config": {
+    "max_overproduction": 1.15,
+    "trace": true
+  },
+  "events": [
+    {
+      "type": "Damage",
+      "target": "c02.n02",
+      "amount": 3600,
+      "builders": {"c01.n01": 0.7, "c03.n01": 0.3},
+      "start": 2,
+      "rebuild_steps": 8,
+      "lag": 3
+    },
+    {
+      "type": "Damage",
+      "kind": "household",
+      "target": "c02",
+      "amount": 1200,
+      "builders": {"c01.n01": 1.0},
+      "start": 2,
+      "rebuild_steps": 6
+    },
+    {
+      "type": "TransportShock",
+      "origin": "c01",
+      "destination": "c02",
+      "reduction": 1.0,
+      "start": 2,
+      "duration": 4
+    }
+  ]
+}

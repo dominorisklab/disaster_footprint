@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this software and report the exact package version and model settings used."
+type: software
+title: Disaster Footprint Model
+authors:
+  - family-names: Wang
+    given-names: Daoping
+repository-code: "https://github.com/daopingw/disaster_footprint"
+license: MIT
+keywords:
+  - disaster footprint
+  - agent-based modelling
+  - production networks
+  - economic recovery

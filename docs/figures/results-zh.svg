@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 309" role="img">
+<title>分地区增加值净缺口</title>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}</style>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#424b53"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="4" y="21" font-size="15" font-weight="600" text-anchor="start" fill="#25292e">地区</text>
+<text x="97" y="21" font-size="16" font-weight="600" text-anchor="start" fill="#25292e">累计缺口（货币单位）</text>
+<text x="769" y="21" font-size="15" font-weight="600" text-anchor="end" fill="#25292e">占基准增加值比例</text>
+<path d="M97 36V199" fill="none" stroke="#bec5cc" stroke-width="0.85"/>
+<text x="97" y="222" font-size="14" font-weight="400" text-anchor="middle" fill="#58616a">0</text>
+<path d="M242 36V199" fill="none" stroke="#bec5cc" stroke-width="0.85"/>
+<text x="242" y="222" font-size="14" font-weight="400" text-anchor="middle" fill="#58616a">10,000</text>
+<path d="M387 36V199" fill="none" stroke="#bec5cc" stroke-width="0.85"/>
+<text x="387" y="222" font-size="14" font-weight="400" text-anchor="middle" fill="#58616a">20,000</text>
+<path d="M532 36V199" fill="none" stroke="#bec5cc" stroke-width="0.85"/>
+<text x="532" y="222" font-size="14" font-weight="400" text-anchor="middle" fill="#58616a">30,000</text>
+<text x="4" y="63" font-size="16" font-weight="400" text-anchor="start" fill="#25292e">c01</text>
+<path d="M97 58H285.4" fill="none" stroke="#244d76" stroke-width="2"/>
+<circle cx="285.4" cy="58" r="4" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<text x="297.3817807324526" y="63" font-size="15" font-weight="400" text-anchor="start" fill="#25292e">12,991.85</text>
+<text x="769" y="63" font-size="15" font-weight="400" text-anchor="end" fill="#25292e">12.03%</text>
+<text x="4" y="103" font-size="16" font-weight="400" text-anchor="start" fill="#25292e">c02</text>
+<path d="M97 98H534.2" fill="none" stroke="#244d76" stroke-width="2"/>
+<circle cx="534.2" cy="98" r="4" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<text x="546.1656971149978" y="103" font-size="15" font-weight="400" text-anchor="start" fill="#25292e">30,149.36</text>
+<text x="769" y="103" font-size="15" font-weight="400" text-anchor="end" fill="#25292e">18.84%</text>
+<text x="4" y="143" font-size="16" font-weight="400" text-anchor="start" fill="#25292e">c03</text>
+<path d="M97 138H129.8" fill="none" stroke="#244d76" stroke-width="2"/>
+<circle cx="129.8" cy="138" r="4" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<text x="141.82136581631818" y="143" font-size="15" font-weight="400" text-anchor="start" fill="#25292e">2,263.54</text>
+<text x="769" y="143" font-size="15" font-weight="400" text-anchor="end" fill="#25292e">0.53%</text>
+<text x="4" y="183" font-size="16" font-weight="400" text-anchor="start" fill="#25292e">c04</text>
+<path d="M97 178H98.3" fill="none" stroke="#244d76" stroke-width="2"/>
+<circle cx="98.3" cy="178" r="4" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<text x="110.31725198179838" y="183" font-size="15" font-weight="400" text-anchor="start" fill="#25292e">90.84</text>
+<text x="769" y="183" font-size="15" font-weight="400" text-anchor="end" fill="#25292e">0.08%</text>
+<path d="M4 241H770" fill="none" stroke="#bec5cc" stroke-width="0.9"/>
+<text x="4" y="268" font-size="15" font-weight="600" text-anchor="start" fill="#25292e">流量记录</text>
+<path d="M151 263h83" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="375" y="268" font-size="15" font-weight="400" text-anchor="middle" fill="#25292e">基准值减去实际值</text>
+<path d="M511 263h83" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="769" y="268" font-size="15" font-weight="400" text-anchor="end" fill="#25292e">按期累计缺口</text>
+<text x="4" y="298" font-size="15" font-weight="600" text-anchor="start" fill="#25292e">资产记录</text>
+<path d="M151 293h83" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="375" y="298" font-size="15" font-weight="400" text-anchor="middle" fill="#25292e">损毁额减去已安装额</text>
+<path d="M511 293h83" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="769" y="298" font-size="15" font-weight="400" text-anchor="end" fill="#25292e">取时点余额</text>
+</svg>

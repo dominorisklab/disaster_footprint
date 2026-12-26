@@ -1,0 +1,4 @@
+include CITATION.cff
+recursive-include examples *.py
+recursive-include docs *.md *.svg *.png
+include tools/build_docs.py tools/guide.css tools/docs-requirements.txt tools/diagrams.py

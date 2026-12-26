@@ -1,0 +1,16 @@
+{
+  "steps": 40,
+  "config": {
+    "inventory_steps": 4
+  },
+  "events": [
+    {
+      "type": "LaborShock",
+      "producer": "c02.n02",
+      "reduction": 0.6,
+      "start": 3,
+      "duration": 15,
+      "recovery": 4
+    }
+  ]
+}

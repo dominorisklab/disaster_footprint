@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 215" role="img">
+<title>From economic shocks to regional output</title>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}</style>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#424b53"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="8" y="40" font-size="19" font-weight="600" text-anchor="start" fill="#25292e">Economy</text>
+<text x="8" y="66" font-size="15" font-weight="400" text-anchor="start" fill="#58616a">Producers and trade</text>
+<text x="8" y="146" font-size="19" font-weight="600" text-anchor="start" fill="#25292e">Events</text>
+<text x="8" y="172" font-size="15" font-weight="400" text-anchor="start" fill="#58616a">Timing and exposure</text>
+<path d="M168 49H190V155H168 M190 102H232" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="342" y="23" font-size="19" font-weight="600" text-anchor="middle" fill="#25292e">Simulation</text>
+<path d="M269 75L332 98" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M270 140L332 107" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M353 98L415 71" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M353 108L415 140" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M426 131V80" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M259 128V83" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<circle cx="259" cy="71" r="9" fill="white" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="259" cy="140" r="9" fill="white" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="426" cy="66" r="9" fill="white" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="426" cy="144" r="9" fill="white" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="342" cy="102" r="10" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<text x="342" y="193" font-size="15" font-weight="400" text-anchor="middle" fill="#58616a">Orders and deliveries</text>
+<path d="M451 102H573" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="510" y="88" font-size="14" font-weight="400" text-anchor="middle" fill="#25292e">Run records</text>
+<text x="682" y="23" font-size="19" font-weight="600" text-anchor="middle" fill="#25292e">Results</text>
+<path d="M593 52V154H769" fill="none" stroke="#25292e" stroke-width="1.2"/>
+<path d="M594 62H769" fill="none" stroke="#bec5cc" stroke-width="1.2" stroke-dasharray="5 4"/>
+<path d="M594.0,62.0L598.4,62.0L602.8,62.0L607.2,104.3L611.6,124.3L616.0,134.7L620.4,138.6L624.8,138.8L629.2,137.3L633.6,135.3L638.0,133.4L642.4,132.0L646.8,130.9L651.2,133.7L655.6,135.2L660.0,137.3L664.4,140.8L668.8,141.5L673.2,135.5L677.6,110.1L682.0,85.8L686.4,65.7L690.8,62.1L695.2,62.0L699.6,62.0L704.0,62.0L708.4,62.0L712.8,62.0L717.2,62.0L721.6,62.0L726.0,62.0L730.4,62.0L734.8,62.0L739.2,62.0L743.6,62.0L748.0,62.0L752.4,62.0L756.8,62.0L761.2,62.0L765.6,62.0" fill="none" stroke="#244d76" stroke-width="2.4"/>
+<text x="682" y="193" font-size="15" font-weight="400" text-anchor="middle" fill="#58616a">Output over time</text>
+</svg>

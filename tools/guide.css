@@ -1,0 +1,83 @@
+/* A reading column with the same type hierarchy in print and on screen. */
+:root {
+  --ink:#25292e;
+  --blue:#244d76;
+  --quiet:#606972;
+  --rule:#c8cdd3;
+  --serif:Charter, "Bitstream Charter", "Iowan Old Style", Georgia, "Songti SC", "Noto Serif CJK SC", serif;
+  --sans:-apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+* { box-sizing:border-box }
+body { margin:0; background:white; color:var(--ink); font:16px/1.72 var(--sans) }
+a { color:var(--blue); text-decoration-thickness:1px; text-underline-offset:3px }
+a:hover { color:#111 }
+.bar,.layout { width:min(1090px,92%); margin:auto; display:flex }
+header { border-bottom:1px solid var(--rule); background:white; position:sticky; top:0; z-index:2 }
+.bar { align-items:baseline; gap:16px; padding:17px 0 15px }
+.bar b { font:600 22px/1.25 var(--serif); letter-spacing:-.4px }
+.bar span { font-size:13px; color:var(--quiet); font-variant-numeric:tabular-nums }
+.bar a { margin-left:auto; font-size:14px }
+.layout { align-items:start; gap:6% }
+nav { position:sticky; top:106px; flex:0 0 204px; max-height:calc(100vh - 120px); overflow:auto }
+nav strong { display:block; padding-bottom:11px; border-bottom:1px solid var(--ink); margin-bottom:9px; font:600 18px/1.45 var(--serif) }
+nav a { display:flex; align-items:baseline; gap:13px; padding:6px 0; color:var(--quiet); text-decoration:none; font-size:14.5px }
+nav span { width:1em; color:#707880; font-variant-numeric:tabular-nums; font-size:13px }
+nav a.active { color:var(--blue); font-weight:650 }
+nav a:hover { text-decoration:underline }
+main { flex:1; min-width:0; max-width:785px; padding-bottom:14vh }
+section { padding:39px 0 45px; border-bottom:1px solid var(--rule); scroll-margin-top:62px }
+h1,h2 { font-family:var(--serif); line-height:1.26; color:#1d2024 }
+h1 { font-weight:550; font-size:clamp(32px,4vw,42px); letter-spacing:-.025em; margin:0 0 20px }
+h2 { font-size:24px; font-weight:600; margin:34px 0 9px }
+:lang(zh) h1,:lang(zh) h2 { letter-spacing:.01em; font-weight:700 }
+:lang(zh) main { line-height:1.9 }
+p { margin:8px 0 15px }
+ul,ol { padding-left:1.55em }
+li { margin:.38em 0 }
+figure { margin:26px 0 30px; border-bottom:1px solid var(--rule); border-top:1px solid var(--rule); padding:18px 0 12px }
+figure img { display:block; width:100%; height:auto }
+figcaption { line-height:1.55; color:#41484f; font-size:14px; margin-top:12px }
+figcaption b { padding-right:.65em; font-weight:600; color:var(--ink) }
+code { font:.9em/1.55 ui-monospace, "SFMono-Regular", Consolas, monospace; color:#273f5b; overflow-wrap:anywhere }
+pre { padding:15px 19px; background:#f5f6f7; border-left:2px solid #a9b6c5; overflow:auto; line-height:1.55 }
+pre code { color:var(--ink) }
+.table { overflow:auto; margin:20px 0 }
+table { width:100%; font-size:14.5px; border-collapse:collapse; line-height:1.6; text-align:left; border-block:1.4px solid var(--ink); font-variant-numeric:tabular-nums }
+th,td { padding:9px 11px; vertical-align:top }
+th { border-bottom:1px solid #7c858b }
+td { border-bottom:1px solid #e5e7e9 }
+tr:last-child td { border:0 }
+td:first-child { font-weight:520 }
+.enlarge { display:block; width:100%; border:0; padding:0; background:white; cursor:zoom-in }
+dialog { width:min(96%,1200px); padding:14px; border:1px solid var(--rule) }
+dialog::backdrop { background:rgba(24,27,32,.56) }
+dialog form { text-align:right }
+dialog button { border:0; background:white; color:var(--blue); padding:5px 10px; cursor:pointer; font-size:15px }
+dialog div { overflow:auto }
+dialog img { width:100%; min-width:770px; margin:14px 0 }
+@media (max-width:880px) {
+  .bar { padding:12px 0 }
+  .bar b { font-size:20px }
+  .bar span,nav strong,nav span { display:none }
+  .layout { display:block }
+  nav { position:static; display:flex; flex-wrap:wrap; padding:10px 0; gap:2px 17px; border-bottom:1px solid var(--rule) }
+  nav a { font-size:13px; padding:3px 0 }
+  section { padding:27px 0 }
+  main { max-width:none }
+  th,td { padding:7px 8px }
+  .table table { min-width:525px }
+  figure { padding:12px 0; margin:22px 0 }
+  figcaption { font-size:13px }
+}
+@media print {
+  header,nav,dialog { display:none }
+  .layout { display:block; width:auto }
+  main { max-width:none }
+  section { break-before:page; padding:0; border:0 }
+  section:first-child { break-before:auto }
+  h1,h2 { break-after:avoid }
+  .table { overflow:visible }
+  table { table-layout:fixed; font-size:10pt; overflow-wrap:anywhere }
+  tr,figure,pre { break-inside:avoid }
+  pre { white-space:pre-wrap }
+}

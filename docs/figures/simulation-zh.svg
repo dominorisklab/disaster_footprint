@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 250" role="img">
+<title>订单和交付的时序</title>
+<style>text{font-family:Arial,"PingFang SC","Microsoft YaHei",sans-serif}</style>
+<defs><marker id="tip" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#424b53"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/>
+<text x="139" y="21" font-size="16" font-weight="600" text-anchor="middle" fill="#25292e">第 t 期期初</text>
+<text x="395" y="21" font-size="16" font-weight="600" text-anchor="middle" fill="#25292e">生产与配给</text>
+<text x="663" y="21" font-size="16" font-weight="600" text-anchor="middle" fill="#25292e">第 t + 1 期期初</text>
+<path d="M139 34V216" fill="none" stroke="#bec5cc" stroke-width="1" stroke-dasharray="5 4"/>
+<path d="M663 34V216" fill="none" stroke="#bec5cc" stroke-width="1" stroke-dasharray="5 4"/>
+<text x="5" y="85" font-size="16" font-weight="600" text-anchor="start" fill="#25292e">供应商</text>
+<path d="M91 80H767" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<text x="5" y="193" font-size="16" font-weight="600" text-anchor="start" fill="#25292e">买方</text>
+<path d="M91 188H767" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M115 183L228 85" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<path d="M342 86L462 182" fill="none" stroke="#244d76" stroke-width="1.8" marker-end="url(#tip)"/>
+<path d="M540 183L655 85" fill="none" stroke="#25292e" stroke-width="1.2" marker-end="url(#tip)"/>
+<circle cx="115" cy="188" r="4.4" fill="#25292e" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="232" cy="80" r="4.4" fill="#25292e" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="342" cy="80" r="4.4" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<circle cx="466" cy="188" r="4.4" fill="#244d76" stroke="#244d76" stroke-width="1.4"/>
+<circle cx="540" cy="188" r="4.4" fill="#25292e" stroke="#25292e" stroke-width="1.4"/>
+<circle cx="660" cy="80" r="4.4" fill="#25292e" stroke="#25292e" stroke-width="1.4"/>
+<text x="186" y="154" font-size="15" font-weight="400" text-anchor="middle" fill="#25292e">本期订单</text>
+<text x="433" y="119" font-size="15" font-weight="400" text-anchor="middle" fill="#244d76">交付</text>
+<text x="625" y="162" font-size="15" font-weight="400" text-anchor="middle" fill="#25292e">下期订单</text>
+<text x="287" y="63" font-size="15" font-weight="400" text-anchor="middle" fill="#58616a">可实现的产出</text>
+<text x="238" y="234" font-size="15" font-weight="400" text-anchor="middle" fill="#58616a">消耗期初库存</text>
+<text x="503" y="234" font-size="15" font-weight="400" text-anchor="middle" fill="#58616a">期末入库并补订</text>
+<text x="722" y="63" font-size="15" font-weight="400" text-anchor="middle" fill="#58616a">更新产能</text>
+</svg>

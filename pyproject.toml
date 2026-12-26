@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "disaster_footprint"
+version = "0.1.0"
+description = "Agent-based disaster footprint assessment on multi-regional production networks"
+readme = "README.md"
+authors = [{name = "Daoping Wang"}]
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["disaster footprint", "agent-based model", "supply chains", "economic recovery"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering",
+]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "pandas>=1.5", "matplotlib>=3.6", "networkx>=3.0"]
+
+[project.scripts]
+dfm = "disaster_footprint.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+disaster_footprint = ["data/*.csv", "data/*.json"]
+
+[tool.ruff]
+line-length = 100
